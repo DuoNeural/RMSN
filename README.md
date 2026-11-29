@@ -2264,13 +2264,13 @@ Both seeds cascade. Seed 2 showed a metastable TS that held for ~15k steps befor
 |---|---|-----|----------|-------|----------|---------|-------|
 | 16 | 384 | 24 | #109 | 1 | [L0] | — | Direct TS, standard upstream |
 | 18 | 432 | **24.0** | #110 | 1 | [L3-L8] | — | Wave-168 thermo (D/L=24 exact, no L0) |
-| 19 | 456 | 24.0 | #124 | TBD | TBD | TBD | Direct TS, completing ~12:50Z |
+| 19 | 456 | 24.0 | **#124** | **3** | **[L1, L5, L7]** | **125.9** | **Direct TS, L=PRIME, no L0, M_eff=3 isolated (Wave-173)** |
 | 20 | 480 | 24.0 | #117 | 4 | [L0,L6,L9,L10,L19] | 98.8 | Direct TS below D_min |
 | 21 | 504 | 24.0 | (Wave-169) | — | — | — | D=D_min metastable, both seeds cascade |
 | 22 | 528 | 24.0 | #118 | 2 | [L18,L20] | 92.1 | Terminal Boundary, late cascade |
 | 24 | 576 | **24.0** | **#123** | **4** | **[{L1,L2},{L10},{L14,L15},{L18-L23}]** | **86.6** | **D/L=24 exact, no L0 (Wave-168 thermo), Terminal Sextet** |
 
-**D/L=24 Law confirmed at L=16, L=18, L=19, L=20, L=21, L=22, L=24 for mw48 — ALL integer.** The Wave-168 thermodynamic mechanism appears only when D/L ratio is EXACTLY integer (Topology #110 at L=18, Topology #123 at L=24).
+**Note:** D/L=24 for all mw48 Ω=1/2 runs by definition (D=24L always). The Wave-173 L mod 4 pattern distinguishes L0 presence, NOT the D/L ratio. Topologies #109,#117 (L mod 4=0, D<D_min) have L0; #110,#124 (L mod 4≠0, D<D_min) do not. Topology #123 (L mod 4=0 but D>D_min) overrides via cascade.
 
 ---
 
@@ -2300,7 +2300,20 @@ mw112 is **above** the cascade ceiling → early TS is metastable, cascade inevi
 
 **The mw48 Depth Sweep validates D_casc(mw48)=504 precisely:** D=480 (L=20) → Direct TS, M_eff=4 (Topology #117). D=504 (L=21) → Metastable TS then cascade (Wave-169). D=528 (L=22) → Late cascade, Terminal Boundary M_eff=2 (Topology #118). D=576 (L=24) → Training showed oscillatory cascade, but **best.pt = Topology #123, M_eff=4 TS** [{L1,L2},{L10},{L14,L15},{L18-L23}], ppl=86.6.
 
-**D/L=24 Integer Commensurateness Law (Topology #123 + #110):** D/L=576/24=24.000 exactly (integer). Same as Topology #110 (D=432, L=18, D/L=24). Both show **no L0 upstream anchor** — TS crystallizes onto L1/L3 instead (Wave-168 thermodynamic basin selection). Integer D/L ratio suppresses the L0 energy basin advantage. This is now confirmed at TWO depths (L=18 and L=24) for mw48. **Conjecture:** Integer D/L at any M_w produces Wave-168 thermodynamic upstream displacement.
+**Wave-173 Candidate: L mod 4 → L0 Anchor Law (Topology #124 completes the picture)**
+
+Topology #124 (mw48 L=19, **L prime**, M_eff=3, [L1,L5,L7], ppl=125.9) confirms the emerging pattern. Among Direct TS topologies with D < D_min(mw48)=504:
+
+| L | L mod 4 | Upstream anchor | Topology |
+|---|---------|-----------------|----------|
+| 16 | **0** | **L0** | #109 M_eff=1 |
+| 18 | 2 | L3-L8 (no L0) | #110 M_eff=1 cluster |
+| 19 | 3 | L1 (no L0) | #124 M_eff=3 prime-depth |
+| 20 | **0** | **L0** | #117 M_eff=4 |
+
+**Conjecture (Wave-173):** For Direct TS with D < D_min: **L mod 4 = 0 → L0 is upstream anchor.** L mod 4 ≠ 0 → TS anchors at L1 or higher. At D > D_min, KZ cascade drift overrides (Topology #123 L=24 shows L1-anchored Terminal Sextet even though 4|24).
+
+**Correction:** D/L = M_w/2 = 24 is true for ALL mw48 Ω=1/2 runs by construction (D = M_w×L×Ω = 24L always). It is NOT a special property of individual runs and cannot distinguish topologies. The earlier claim of a "D/L=24 Integer Law" was incorrect.
 
 ---
 
@@ -2472,7 +2485,7 @@ python3 eval_standard_benchmarks.py \
 
 ## 🔗 DuoNeural Ecosystem
 
-* **[DuoNeural Lab on Hugging Face](https://huggingface.co/DuoNeural)** (123+ Topologies & Datasets — #118-#123 added Nov 29 2026)
+* **[DuoNeural Lab on Hugging Face](https://huggingface.co/DuoNeural)** (124+ Topologies & Datasets — #118-#124 added Nov 29 2026)
 * **[SRSN: Symplectic Reversible State Networks](https://github.com/DuoNeural/SRSN)**
 * **[PULSE: Unitary-Lindbladian Sequence Engine](https://github.com/DuoNeural/PULSE)**
 * **[Official DuoNeural Website](https://duoneural.com)**
