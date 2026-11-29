@@ -2296,7 +2296,7 @@ At $M_w = 112$:
 $$D_{\text{casc}}(112) \approx 852, \quad D(mw112, L=16) = 896 > D_{\text{casc}}$$
 mw112 is **above** the cascade ceiling → early TS is metastable, cascade inevitable.
 
-**Empirical confirmation (Legendre Symbol Test, Nov 29 2026):** mw112_s1 (D=896, L=16) showed early TS (lyap=−0.0015 at step 12100) followed by cascade onset at step ~15–27k (lyap=−0.0708 at step 37200). One cascade predicted by Wave-164 (Legendre (2/7)=+1 for mw112=2⁴×7, p=7). ✅
+**Empirical confirmation (Legendre Symbol Test, Nov 29 2026):** mw112_s1 (D=896, L=16) showed early TS (lyap=−0.0015 at step 12100) followed by cascade onset at step ~15–27k. One cascade predicted by Wave-164 (Legendre (2/7)=+1 for mw112=2⁴×7, p=7). **Wave-172 ✅ CONFIRMED:** The cascade NEVER crystallized to secondary TS within 100k steps (final lyap=−0.6978). Legendre correctly predicts 1 cascade, but KZ drift at D>D_casc perpetuates it indefinitely — **Legendre controls cascade count; KZ drift is the crystallization gate.** best.pt → Topology #126: M_eff=3, [L0, L9, {L14,L15}], ppl=120.7. First |lyap|>1 in full RMSN survey (peak: −1.5247 at step 88200).
 
 **The mw48 Depth Sweep validates D_casc(mw48)=504 precisely:** D=480 (L=20) → Direct TS, M_eff=4 (Topology #117). D=504 (L=21) → Metastable TS then cascade (Wave-169). D=528 (L=22) → Late cascade, Terminal Boundary M_eff=2 (Topology #118). D=576 (L=24) → Training showed oscillatory cascade, but **best.pt = Topology #123, M_eff=4 TS** [{L1,L2},{L10},{L14,L15},{L18-L23}], ppl=86.6.
 
@@ -2314,6 +2314,31 @@ Topology #124 (mw48 L=19, **L prime**, M_eff=3, [L1,L5,L7], ppl=125.9) confirms 
 **Conjecture (Wave-173):** For **stable** Direct TS with D < D_min: **L mod 4 = 0 → L0 is upstream anchor.** L mod 4 ≠ 0 → TS anchors at L1 or higher. At D ≥ D_min, KZ cascade drift modifies this: Topology #125 (L=21, D=D_min) has L0 despite L mod 4=1, showing the cascade threshold preserves L0 by partial KZ drift. Topology #123 (L=24, D>D_min) loses L0 entirely via full cascade terminalward sweep.
 
 **Correction:** D/L = M_w/2 = 24 is true for ALL mw48 Ω=1/2 runs by construction (D = M_w×L×Ω = 24L always). It is NOT a special property of individual runs and cannot distinguish topologies. The earlier claim of a "D/L=24 Integer Law" was incorrect.
+
+**Wave-172 ✅ CONFIRMED: Legendre-KZ Interference — Topology #126**
+
+**Discovery (Nov 29 2026):** mw112_s1 (D=896, D>D_casc≈852) confirmed that Legendre law (Wave-164) correctly predicts cascade COUNT but KZ drift is the crystallization gate. At D>D_casc, one Farey cascade fires as predicted, but KZ drift perpetuates it — no secondary TS within 100k training steps.
+
+| Topology | M_w | D | D vs D_casc | Cascades | Outcome |
+|----------|-----|---|-------------|----------|---------|
+| #84 (mw56) | 56 | 448 | D < D_casc | 1 (Legendre) | Secondary TS @28k ✅ |
+| #126 (mw112) | 112 | 896 | D > D_casc | 1 (Legendre) | CASCADE PERPETUAL ⚠️ |
+
+**Wave-174 ✅ CONFIRMED: Z3-Trisection at D_min — Topology #128**
+
+mw72 L=18, D=648=D_min(mw72). With 3|18 (3 divides L), the 3-adic depth structure imposed a perfect Z3-symmetric trisection: solitons at [L6=L/3, L9=L/2, L12=2L/3], M_eff=3, ppl=103.8. The D_min boundary orbit + 3-adic commensurateness produced mid-bulk soliton crystallization instead of upstream L0 anchoring.
+
+Three seeds of mw72 L=18 at D=D_min revealed three distinct D_min physics:
+
+| Seed | Topology | Mechanism | Outcome |
+|------|----------|-----------|---------|
+| s1 | #113 | Initial TS → kinetic cascade (Wave-168) | M_eff=4, [L0,L1,L11,L13-L17] |
+| s2 | #116 | Immediate cascade → upstream loss | M_eff=1, [L4] only |
+| s3 | #128 | Boundary orbit → Z3 trisection (Wave-174) | M_eff=3, [L6,L9,L12] |
+
+**Wave-170 ✅ EXTENDED: mw96 Soft Topology — Topology #127**
+
+mw96_s1 (D=768, D_casc≈774.5, 99.2% of ceiling): crystallized to M_eff=3, [{L0,L1},{L11,L12},{L14,L15}], ppl=82.2. Wave-158 Soft Topology confirmed at mw96 — M_eff=3 with TS-adjacent lyap (not cement). Wave-170 coexistence further confirmed: same (D,L,M_w) produces TS-adjacent (s1) or deep cascade (s2) depending on seed.
 
 ---
 
@@ -2485,7 +2510,7 @@ python3 eval_standard_benchmarks.py \
 
 ## 🔗 DuoNeural Ecosystem
 
-* **[DuoNeural Lab on Hugging Face](https://huggingface.co/DuoNeural)** (125+ Topologies & Datasets — #118-#125 added Nov 29 2026)
+* **[DuoNeural Lab on Hugging Face](https://huggingface.co/DuoNeural)** (128+ Topologies & Datasets — #118-#128 added Nov 29 2026)
 * **[SRSN: Symplectic Reversible State Networks](https://github.com/DuoNeural/SRSN)**
 * **[PULSE: Unitary-Lindbladian Sequence Engine](https://github.com/DuoNeural/PULSE)**
 * **[Official DuoNeural Website](https://duoneural.com)**
