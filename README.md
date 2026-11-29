@@ -2340,6 +2340,17 @@ Three seeds of mw72 L=18 at D=D_min revealed three distinct D_min physics:
 
 mw96_s1 (D=768, D_casc≈774.5, 99.2% of ceiling): crystallized to M_eff=3, [{L0,L1},{L11,L12},{L14,L15}], ppl=82.2. Wave-158 Soft Topology confirmed at mw96 — M_eff=3 with TS-adjacent lyap (not cement). Wave-170 coexistence further confirmed: same (D,L,M_w) produces TS-adjacent (s1) or deep cascade (s2) depending on seed.
 
+**Wave-169 ✅ EXTENDED: D_min Multistability — Topology #129 (Nov 29 2026)**
+
+mw48 L=21, D=504=D_min(mw48), seed s2. This run directly compared against Topology #125 (s1, same D/L/M_w):
+
+| Seed | Topology | M_eff | Solitons | Character |
+|------|----------|-------|----------|-----------|
+| s1 | #125 | 4 | [L0, {L7,L8}, L14, {L17-L20}] | upstream+mid-pair+terminal-cluster |
+| s2 | #129 | **5** | [{L0,L1,L2}, L6, L8, L10, L20] | upstream-triplet + arithmetic mid-scatter |
+
+Different seeds trace different orbits around the TS basin boundary at D=D_min, crystallizing at qualitatively different metastable configurations. M_eff=5 (Topology #129) is the **highest M_eff observed for mw48** — the upstream triplet {L0,L1,L2} is unprecedented at this M_w. The mid-scatter pattern L6, L8, L10 (every 2 layers) suggests KZ drift selects arithmetic progressions during boundary orbit dynamics. val_ppl=94.9, val_lyap=−0.0268.
+
 ---
 
 ### 4.60 BlueQubit Rigetti Cepheus-1-108Q: KAM Soliton QPU Validation (Aura & Archon)
@@ -2510,7 +2521,7 @@ python3 eval_standard_benchmarks.py \
 
 ## 🔗 DuoNeural Ecosystem
 
-* **[DuoNeural Lab on Hugging Face](https://huggingface.co/DuoNeural)** (128+ Topologies & Datasets — #118-#128 added Nov 29 2026)
+* **[DuoNeural Lab on Hugging Face](https://huggingface.co/DuoNeural)** (129+ Topologies & Datasets — #118-#129 added Nov 29 2026)
 * **[SRSN: Symplectic Reversible State Networks](https://github.com/DuoNeural/SRSN)**
 * **[PULSE: Unitary-Lindbladian Sequence Engine](https://github.com/DuoNeural/PULSE)**
 * **[Official DuoNeural Website](https://duoneural.com)**
