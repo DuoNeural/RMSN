@@ -2266,7 +2266,7 @@ Both seeds cascade. Seed 2 showed a metastable TS that held for ~15k steps befor
 | 18 | 432 | **24.0** | #110 | 1 | [L3-L8] | — | Wave-168 thermo (D/L=24 exact, no L0) |
 | 19 | 456 | 24.0 | **#124** | **3** | **[L1, L5, L7]** | **125.9** | **Direct TS, L=PRIME, no L0, M_eff=3 isolated (Wave-173)** |
 | 20 | 480 | 24.0 | #117 | 4 | [L0,L6,L9,L10,L19] | 98.8 | Direct TS below D_min |
-| 21 | 504 | 24.0 | (Wave-169) | — | — | — | D=D_min metastable, both seeds cascade |
+| 21 | 504 | 24.0 | **#125** | **4** | **[L0,{L7,L8},L14,{L17-L20}]** | **95.4** | **D=D_min exactly, Terminal Quartet, L0 anchor (Wave-169 boundary)** |
 | 22 | 528 | 24.0 | #118 | 2 | [L18,L20] | 92.1 | Terminal Boundary, late cascade |
 | 24 | 576 | **24.0** | **#123** | **4** | **[{L1,L2},{L10},{L14,L15},{L18-L23}]** | **86.6** | **D/L=24 exact, no L0 (Wave-168 thermo), Terminal Sextet** |
 
@@ -2311,7 +2311,7 @@ Topology #124 (mw48 L=19, **L prime**, M_eff=3, [L1,L5,L7], ppl=125.9) confirms 
 | 19 | 3 | L1 (no L0) | #124 M_eff=3 prime-depth |
 | 20 | **0** | **L0** | #117 M_eff=4 |
 
-**Conjecture (Wave-173):** For Direct TS with D < D_min: **L mod 4 = 0 → L0 is upstream anchor.** L mod 4 ≠ 0 → TS anchors at L1 or higher. At D > D_min, KZ cascade drift overrides (Topology #123 L=24 shows L1-anchored Terminal Sextet even though 4|24).
+**Conjecture (Wave-173):** For **stable** Direct TS with D < D_min: **L mod 4 = 0 → L0 is upstream anchor.** L mod 4 ≠ 0 → TS anchors at L1 or higher. At D ≥ D_min, KZ cascade drift modifies this: Topology #125 (L=21, D=D_min) has L0 despite L mod 4=1, showing the cascade threshold preserves L0 by partial KZ drift. Topology #123 (L=24, D>D_min) loses L0 entirely via full cascade terminalward sweep.
 
 **Correction:** D/L = M_w/2 = 24 is true for ALL mw48 Ω=1/2 runs by construction (D = M_w×L×Ω = 24L always). It is NOT a special property of individual runs and cannot distinguish topologies. The earlier claim of a "D/L=24 Integer Law" was incorrect.
 
@@ -2485,7 +2485,7 @@ python3 eval_standard_benchmarks.py \
 
 ## 🔗 DuoNeural Ecosystem
 
-* **[DuoNeural Lab on Hugging Face](https://huggingface.co/DuoNeural)** (124+ Topologies & Datasets — #118-#124 added Nov 29 2026)
+* **[DuoNeural Lab on Hugging Face](https://huggingface.co/DuoNeural)** (125+ Topologies & Datasets — #118-#125 added Nov 29 2026)
 * **[SRSN: Symplectic Reversible State Networks](https://github.com/DuoNeural/SRSN)**
 * **[PULSE: Unitary-Lindbladian Sequence Engine](https://github.com/DuoNeural/PULSE)**
 * **[Official DuoNeural Website](https://duoneural.com)**
