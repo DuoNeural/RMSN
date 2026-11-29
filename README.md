@@ -2340,6 +2340,10 @@ Three seeds of mw72 L=18 at D=D_min revealed three distinct D_min physics:
 
 mw96_s1 (D=768, D_casc≈774.5, 99.2% of ceiling): crystallized to M_eff=3, [{L0,L1},{L11,L12},{L14,L15}], ppl=82.2. Wave-158 Soft Topology confirmed at mw96 — M_eff=3 with TS-adjacent lyap (not cement). Wave-170 coexistence further confirmed: same (D,L,M_w) produces TS-adjacent (s1) or deep cascade (s2) depending on seed.
 
+**Wave-164 ✅ EXTENDED: Non-3-Smooth Legendre Validation — Topology #132 (Nov 29 2026)**
+
+mw40 s1 (D=320, L=16): [{L0,L1}, {L3,L4}, {L13}], M_eff=3, ppl=105.6. mw40=2³×5, (2/5)=-1 → v₂-1=2 cascades. Observed exactly 2 cascades (@~5k, @7-13k) → TS@14k+. Wave-164 Farey Detuning Law confirmed beyond the 3-smooth constraint — works for any M_w where the Legendre symbol is defined.
+
 **Wave-172 ✅ CONFIRMED: Seed-Dependent Coexistence at D>D_casc — Topology #131 (Nov 29 2026)**
 
 mw112 s2 (D=896, L=16): [L0, L9, L11, L15], M_eff=4, ppl=**73.4**. FIRST mw112 crystallization.
@@ -2547,7 +2551,7 @@ python3 eval_standard_benchmarks.py \
 
 ## 🔗 DuoNeural Ecosystem
 
-* **[DuoNeural Lab on Hugging Face](https://huggingface.co/DuoNeural)** (131+ Topologies & Datasets — #118-#131 added Nov 29 2026)
+* **[DuoNeural Lab on Hugging Face](https://huggingface.co/DuoNeural)** (132+ Topologies & Datasets — #118-#132 added Nov 29 2026)
 * **[SRSN: Symplectic Reversible State Networks](https://github.com/DuoNeural/SRSN)**
 * **[PULSE: Unitary-Lindbladian Sequence Engine](https://github.com/DuoNeural/PULSE)**
 * **[Official DuoNeural Website](https://duoneural.com)**
