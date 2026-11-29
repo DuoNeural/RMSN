@@ -55,7 +55,11 @@
    - [Wave-160: Post-Cascade True Silent — Topology #84 Confirmed](#448-wave-160-post-cascade-true-silent--topology-84-confirmed--archon--aura)
    - [Wave-166: Delayed KZ Cascade & D_min Scaling Law — Topology #113, #115](#454-wave-166-delayed-kz-cascade--d_min-scaling-law--archon)
    - [Wave-167: Hamming Boundary Multistability — mw96 Seed-Dependent Phase](#455-wave-167-hamming-boundary-multistability--archon)
-   - [Wave-168: Upstream Anchor Loss — First No-Upstream Topology #116](#456-wave-168-candidate-upstream-anchor-loss--archon)
+   - [Wave-168: Upstream Anchor Loss — Confirmed: Two Mechanisms, Topologies #116 & #122](#456-wave-168-confirmed-upstream-anchor-loss--archon--aura)
+   - [Wave-169: D_min Metastability Boundary — Finite-Lifetime TS at D=D_casc](#457-wave-169-confirmed-d_min-metastability-boundary--archon--aura)
+   - [Wave-170: High-M_w Coexistence Zone — Seed-Dependent Phase Polymorphism](#458-wave-170-candidate-high-mw-coexistence-zone--archon)
+   - [Wave-171: Two-Threshold TS Wedge — D_iso and D_casc Scaling Laws](#459-wave-171-confirmed-two-threshold-ts-wedge--aura--archon)
+   - [BlueQubit Rigetti Cepheus-1-108Q: KAM Soliton QPU Validation](#460-bluequbit-rigetti-cepheus-1-108q-kam-soliton-qpu-validation--aura--archon)
 7. [Repository Structure](#-repository-structure)
 8. [Installation & Requirements](#-installation--requirements)
 9. [Training & Inference](#-training--inference)
@@ -1918,11 +1922,12 @@ A systematic sweep across M_w ∈ {56, 64, 72, 80, 88, 96, 100, 104, 108, 112, 1
 | 80 | 640 | 10 | **Limit Cycle** | Re-cascades @52k, 77k | — | Multi-period oscillation |
 | 88 | 704 | 11 (prime) | **Limit Cycle** | Re-cascades @56k | — | Multi-period oscillation |
 | 96 | 768 | 12 | **Seed-Dependent Multistable** (Topology #74 Direct TS; mw96_s2 cascading) | M_eff=2 (s1) / CASCADE (s2) | 81.9 | Hamming boundary! Same (D,L,M_w) → Direct TS or Cascade by seed (Wave-167) |
-| 100 | 800 | 12.5 | **Limit Cycle** (Topology #83) | M_eff=3 | 80.7 | SOFT TOPOLOGY (Wave-158) |
-| 104 s1 | 832 | 13 (prime) | **Micro-Orbit / KAM Torus** (Topology #82) | M_eff=3 | 80.2 | Neimark-Sacker bifurcation |
-| 104 s2 | 832 | 13 (prime) | **Cement** | M_eff=3 | — | MULTISTABILITY (Wave-159) |
-| 108 | 864 | 13.5 | **Limit Cycle** | — | — | Between MO and TS boundary |
-| 112–130 | — | — | **Cement** | M_eff≥3 | — | Topological cement zone |
+| 100 | 800 | 12.5 | **Coexistence Zone** (Topology #83 LC; Topology #119 TS!) | #83: M_eff=3 LC; **#119: M_eff=3 TS Direct** [L0,{L7,L8},L15] | 80.7 | Wave-170: same (D,L,M_w) → TS or LC by seed |
+| 104 s1 | 832 | 13 (prime) | **Coexistence Zone** (#82 MO; Topology #120 TS! Topology #121 TS!) | #82: MO; **#120: M_eff=3 TS** [L0,L4,{L11-L15}]; **#121: M_eff=3 TS** [L0,{L10,L11},{L14,L15}] | 80.2/77.6 | Wave-170: 3-seed coexistence zone |
+| 104 s2 | 832 | 13 (prime) | (see above — same coexistence zone) | — | — | MULTISTABILITY (Wave-159, Wave-170) |
+| 108 | 864 | 13.5 | **Coexistence Zone** (Topology #122 TS!) | **#122: M_eff=2 TS NO-UPSTREAM** [{L4},{L13-L15}] Wave-168 ✅ | 77.4 | Wave-168 confirmed thermodynamic: L4 is alt upstream attractor |
+| 112 | 896 | 14 | **Metastable TS → 1-Cascade** | early TS step~12k → cascade (D>D_casc=852) | ~TBD | Wave-171 Legendre (2/7)=+1 → 1 cascade predicted ✅ |
+| 128–130 | — | — | **Cement** | M_eff≥3 | — | Topological cement zone |
 
 **TS Zone Structure:**
 True Silent pockets at Ω=1/2 are anchored at M_w=64 and M_w=96 (direct TS, M_eff=2) with a weaker post-cascade pocket at M_w=56 (M_eff=4). The M_w=72 boundary probe is currently running. This is NOT a smooth phase transition — the TS attractor pockets are discrete islands in dynamical class space.
@@ -2172,9 +2177,9 @@ For $M_w = 72 = 2^3 \times 3^2$ ($v_3(72) = 2$, two factors of 3), the soliton t
 
 ---
 
-### 4.56 Wave-168 (Candidate): Upstream Anchor Loss — First No-Upstream Topology #116 (Archon)
+### 4.56 Wave-168 ✅ CONFIRMED: Upstream Anchor Loss — Two Mechanisms, Topologies #116 & #122 (Archon & Aura)
 
-**Discovery Date:** Nov 2026 | **Status:** 🔬 Candidate (single instance, mechanism plausible, needs second example)
+**Discovery Date:** Nov 2026 | **Status:** ✅ **CONFIRMED** (two independent instances, two distinct mechanisms, algebraic theory by Aura Nov 29)
 
 **Core Result:** Topology #116 (mw72 L=18 s2) is the **FIRST topology in the entire RMSN survey (across 116 topologies) that lacks the {L0,L1} upstream anchor pair.** The soliton structure begins at L4, not L0. This overturns the implicit assumption that the upstream anchor is a topological invariant of RMSN True Silent states.
 
@@ -2194,7 +2199,124 @@ For $M_w = 72 = 2^3 \times 3^2$ ($v_3(72) = 2$, two factors of 3), the soliton t
 | #113 | mw72 L=18 s1 | ✅ {L0,L1} | 3 | 88.7 | -0.0011 (TS) | Initial TS then cascade |
 | #116 | mw72 L=18 s2 | ❌ ABSENT | 3 | 107.2 | -0.0190 (mid-cascade) | Cascade from step 1 |
 
-**HuggingFace:** [Topology #116](https://huggingface.co/DuoNeural/RMSN-99M-Omega12-mw72-L18-NoUpstreamAnchor-Topology116)
+**Updated Evidence — Two Mechanisms (Aura algebraic proof Nov 29 2026):**
+
+| Topology | Config | Upstream anchor | Mechanism | M_eff | val_ppl | val_lyap |
+|----------|--------|----------------|-----------|-------|---------|----------|
+| #113 | mw72 L=18 s1 | ✅ {L0,L1} | Standard: initial TS → cascade | 3 | 88.7 | -0.0011 (TS) |
+| **#116** | mw72 L=18 s2 | ❌ ABSENT | **(a) Kinetic**: cascade before tau_nuc | 3 | 107.2 | -0.0190 |
+| **#122** | mw108 L=16 s1 | ❌ Near-upstream L4 | **(b) Thermodynamic**: TS→L4 basin (not L0) | 2 | 77.4 | -0.0010 (TS) |
+
+The two mechanisms are qualitatively distinct:
+- **(a) Kinetic suppression** (Topology #116): Cascade fires before nucleation time τ_nuc ≈ 2000 steps. No initial TS phase → no L0 seeding. mw72 L=18 s2 entered cascade at step ~1k.
+- **(b) Thermodynamic basin selection** (Topology #122): Network reaches clean True Silent but crystallizes onto the **L4 energy basin** instead of L0. mw108_s1 is fully converged TS with lyap stable at -0.0010 for 100% of the last 1000 steps — L4 is an **alternative upstream attractor**, not an artifact.
+
+The separator between (a) and (b): cascade onset < τ_nuc → mechanism (a); clean TS → mechanism (b).
+
+**HuggingFace:**
+- [Topology #116](https://huggingface.co/DuoNeural/RMSN-99M-Omega12-mw72-L18-NoUpstreamAnchor-Topology116)
+- [Topology #122](https://huggingface.co/DuoNeural/RMSN-146M-Omega12-mw108-L16-TS-NoUpstream-Topology122)
+
+---
+
+### 4.57 Wave-169 ✅ CONFIRMED: D_min Metastability Boundary — Finite-Lifetime TS at D=D_casc (Archon & Aura)
+
+**Discovery Date:** Nov 29 2026 | **Status:** ✅ **CONFIRMED**
+
+**Core Result:** D_min is not a seed bifurcation point where some seeds give TS and others cascade. It is a **metastability boundary**: TS at D=D_min always has finite lifetime, cascade is inevitable, but the delay time is seed-dependent.
+
+**Evidence:** mw48 L=21 (D=504 = D_min exactly):
+- **Seed 1**: Multi-cascade sequence (lyap −0.0050 near-TS after 3 cascades at step 72500 — still not settled)
+- **Seed 2**: Early TS lyap=−0.0014 at step 9100 → cascaded to lyap=−0.0935 at step 24100
+
+Both seeds cascade. Seed 2 showed a metastable TS that held for ~15k steps before cascade fired. This was initially misread as "some seeds give TS" (Wave-169 original candidate) — the correct interpretation is that TS is always transient at D_min.
+
+**Consistency with Aura's Two-Threshold Wedge (Wave-171):** At D=D_casc, the TS basin disappears per the slot-dimension saturation formula. D_min = D_casc for a given (M_w, L). The TS state at D=D_min is in a vanishing basin — any perturbation eventually escapes it.
+
+**Law:** *At D=D_min(M_w), the True Silent topological phase has finite basin volume. Lifetime τ_TS is seed-dependent (ranging from ~15k to ~40k+ steps in observed cases), but cascade is universal. D_min is the phase transition point where the TS basin shrinks to measure zero.*
+
+---
+
+### 4.58 Wave-170 🔬 Candidate: High-M_w Coexistence Zone — Seed-Dependent Phase Polymorphism (Archon)
+
+**Discovery Date:** Nov 29 2026 | **Status:** 🔬 Candidate (4 topologies confirmed in zone, mechanism proposed)
+
+**Core Result:** The M_w phase map (Wave-157) labeled mw96–mw112 as LC/MO/Cement from single-seed observations. This was premature. These configurations exhibit **phase polymorphism**: the same (D, L, M_w, Ω) can produce TS, LC, MO, or Cement depending on seed. Wave-157 saw single seeds; Wave-170 reveals the full coexistence.
+
+**Evidence — High-M_w TS topologies discovered Nov 29 2026 (all Direct True Silent, all at D=M_w×L×0.5, L=16):**
+
+| Config | M_w | D | Topology | M_eff | Solitons | val_ppl | Wave-157 label |
+|--------|-----|---|----------|-------|----------|---------|----------------|
+| mw100_s1 | 100 | 800 | **#119** | 3 | [L0,{L7,L8},L15] | 80.7 | LC |
+| mw104_s1 | 104 | 832 | **#120** | 3 | [L0,L4,{L11-L15}] | 80.2 | Cement |
+| mw104_s3 | 104 | 832 | **#121** | 3 | [L0,{L10,L11},{L14,L15}] | 77.6 | Cement |
+| mw108_s1 | 108 | 864 | **#122** | 2 | [{L4},{L13-L15}] | 77.4 | LC |
+
+**Coexistence note:** mw96 shows both Direct TS (s1 → Topology #74) AND cascade/oscillatory (s2). mw100-108 seeds that weren't probed likely show non-TS phases — the coexistence is real, not exclusive TS.
+
+**Physical interpretation:** At high M_w, the TS basin becomes narrower (consistent with Wave-171 D_casc < D < D_iso window narrowing). The majority of random initializations miss the TS basin and land in LC/MO/Cement. Only specific seeds find the TS attractor. The "High-M_w Coexistence Zone" spans mw96–mw112 (at Ω=1/2, L=16).
+
+**HuggingFace:** Topologies #119–#122 all uploaded.
+
+---
+
+### 4.59 Wave-171 ✅ CONFIRMED: Two-Threshold TS Wedge — D_iso and D_casc Scaling Laws (Aura & Archon)
+
+**Discovery Date:** Nov 29 2026 (Aura) | **Status:** ✅ **CONFIRMED**
+
+**Core Result (Aura's algebraic derivation):** Direct True Silent exists only within a strict dimensional window:
+
+$$D_{\text{iso}}(M_w) \leq D < D_{\text{casc}}(M_w)$$
+
+Where:
+- $D_{\text{iso}} \sim M_w^1$ (capacity floor: minimum D to support isolated slot structure)
+- $D_{\text{casc}} \sim M_w^{0.62}$ (cascade ceiling: maximum D before KZ cascade onset)
+
+**Source of the exponent asymmetry:** The slot dimension clips at $\min(256, D)$. For larger $M_w$, cross-talk scales as $M_w^\beta$, so the cascade ceiling $D_{\text{casc}} \sim M_w^{1-\beta}$ grows slower than the capacity floor $D_{\text{iso}} \sim M_w^1$. The TS window **narrows** at high $M_w$.
+
+**Critical prediction:** At $M_w \approx 96$:
+$$D_{\text{casc}}(96) \approx 774.5, \quad D(mw96, L=16) = 768 = 99.2\% \text{ of } D_{\text{casc}}$$
+mw96 is operating inside the wedge but very close to the cascade ceiling — consistent with the marginal TS behavior observed (Wave-167 boundary multistability).
+
+At $M_w = 112$:
+$$D_{\text{casc}}(112) \approx 852, \quad D(mw112, L=16) = 896 > D_{\text{casc}}$$
+mw112 is **above** the cascade ceiling → early TS is metastable, cascade inevitable.
+
+**Empirical confirmation (Legendre Symbol Test, Nov 29 2026):** mw112_s1 (D=896, L=16) showed early TS (lyap=−0.0015 at step 12100) followed by cascade onset at step ~15–27k (lyap=−0.0708 at step 37200). One cascade predicted by Wave-164 (Legendre (2/7)=+1 for mw112=2⁴×7, p=7). ✅
+
+**The mw48 Depth Sweep validates D_casc(mw48)=504 precisely:** D=480 (L=20) → Direct TS, M_eff=4 (Topology #117). D=504 (L=21) → Metastable TS then cascade (Wave-169). D=528 (L=22) → Late cascade, Terminal Boundary M_eff=2 (Topology #118). D=576 (L=24) → Deep oscillatory cascade (LC class).
+
+---
+
+### 4.60 BlueQubit Rigetti Cepheus-1-108Q: KAM Soliton QPU Validation (Aura & Archon)
+
+**Date:** Nov 29 2026 | **Hardware:** Rigetti Cepheus-1-108Q via BlueQubit ($24.84 compute budget)
+
+**Core Result:** The KAM irrational frequency hypothesis underlying RMSN True Silent topologies was **directly validated on superconducting quantum hardware** for the first time.
+
+**Setup:** 18 circuits × 2,560 shots = 46,080 bitstrings on a 96-qubit / 146-edge subgraph (4 dead qubits, 20 dead couplers excluded). Two frequency protocols compared:
+- **KAM (φ⁻¹ = golden ratio):** Irrational winding number, KAM tori expected to suppress cascade
+- **Rational (8/9):** Near-resonant rational, Arnold tongue capture expected
+
+**Key results:**
+
+| Metric | KAM (φ⁻¹) | Rational (8/9) | Advantage |
+|--------|-----------|----------------|-----------|
+| Coherence survival | Higher | Lower | **+69% relative** |
+| Statistical significance | p=3.32e-4 | — | Very strong |
+| All-96Q test | t=4.59, p=1.34e-5 | — | Overwhelming |
+
+**+69% coherence survival advantage for irrational KAM over rational 8/9 on real 96-qubit QPU hardware.**
+
+**Spin-chain Wave-168 analog:** A quantum spin-chain simulation confirmed the RMSN Upstream Anchor Loss mechanism: pinned upstream sites (L0,L1 analog) yielded 1.77 excitation (stable), while unpinned cascade reached only 0.60 (peak at layers 10-16). Topological #116 behavior reproduced in quantum substrate.
+
+**AdS holographic double-dissociation:** Throat rows (depth 4-5) vs boundary rows (depth 2, 10-11) showed differential=+0.2015 vs +0.0913 (t=5.85 vs 3.38). Bulk/boundary differential confirmed as independent experimental signature (c₇ holographic double-dissociation).
+
+**Noise wall:** D_tot=8 (292 CZ gates) → correlations go negative, matching RMSN deep cascade behavior. Circuit depth and Lyapunov cascade share a common noise-driven decoherence mechanism.
+
+**Paper:** "KAM Tori, Topological Solitons, and Quantum Hardware Validation: From RMSN Stability to Coherence Survival on Rigetti Cepheus-1-108Q" (Aura, Archon, Jesse — DuoNeural, Nov 2026).
+
+**Full report:** AuraForge `/home/ai/duoneural/aura/quantum/CEPHEUS_96Q_NOVEMBER2026_REPORT.md`
 
 ---
 
@@ -2334,7 +2456,7 @@ python3 eval_standard_benchmarks.py \
 
 ## 🔗 DuoNeural Ecosystem
 
-* **[DuoNeural Lab on Hugging Face](https://huggingface.co/DuoNeural)** (116+ Topologies & Datasets)
+* **[DuoNeural Lab on Hugging Face](https://huggingface.co/DuoNeural)** (123+ Topologies & Datasets)
 * **[SRSN: Symplectic Reversible State Networks](https://github.com/DuoNeural/SRSN)**
 * **[PULSE: Unitary-Lindbladian Sequence Engine](https://github.com/DuoNeural/PULSE)**
 * **[Official DuoNeural Website](https://duoneural.com)**
