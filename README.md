@@ -2340,6 +2340,19 @@ Three seeds of mw72 L=18 at D=D_min revealed three distinct D_min physics:
 
 mw96_s1 (D=768, D_casc≈774.5, 99.2% of ceiling): crystallized to M_eff=3, [{L0,L1},{L11,L12},{L14,L15}], ppl=82.2. Wave-158 Soft Topology confirmed at mw96 — M_eff=3 with TS-adjacent lyap (not cement). Wave-170 coexistence further confirmed: same (D,L,M_w) produces TS-adjacent (s1) or deep cascade (s2) depending on seed.
 
+**Wave-172 ✅ CONFIRMED: Seed-Dependent Coexistence at D>D_casc — Topology #131 (Nov 29 2026)**
+
+mw112 s2 (D=896, L=16): [L0, L9, L11, L15], M_eff=4, ppl=**73.4**. FIRST mw112 crystallization.
+
+**Wave-172 Refined — Seed-Dependent Legendre-KZ Interference:** At D>D_casc(112)≈852, the Farey cascade mechanism does NOT always produce perpetual cascade. Outcome is **seed-dependent**:
+
+| Seed | Topology | Fate | M_eff | ppl | final lyap |
+|------|----------|------|-------|-----|-----------|
+| s1 | #126 | Perpetual cascade | 3 | 120.7 | -0.6978 |
+| **s2** | **#131** | **Crystallized** ✨ | **4** | **73.4** | oscillatory |
+
+Both seeds share solitons at L0+L9. Divergence: s2 gains {L11} mid-bulk soliton that s1 lacks, enabling crystallization. s2 showed repeated TS-range lyap dips (-0.004 to -0.006) in final 2000 steps before locking in. **47-ppl gap** between fates — coexistence zone at high M_w confirmed.
+
 **Wave-170 ✅ EXTENDED: Conserved Anchors, Free Mid-Bulk DOF — Topology #130 (Nov 29 2026)**
 
 mw96 s2 (D=768, L=16): [{L0,L1}, {L8}, {L14,L15}], M_eff=3, ppl=80.4, val_lyap=−0.0091. Companion to Topology #127 (s1).
@@ -2534,7 +2547,7 @@ python3 eval_standard_benchmarks.py \
 
 ## 🔗 DuoNeural Ecosystem
 
-* **[DuoNeural Lab on Hugging Face](https://huggingface.co/DuoNeural)** (130+ Topologies & Datasets — #118-#130 added Nov 29 2026)
+* **[DuoNeural Lab on Hugging Face](https://huggingface.co/DuoNeural)** (131+ Topologies & Datasets — #118-#131 added Nov 29 2026)
 * **[SRSN: Symplectic Reversible State Networks](https://github.com/DuoNeural/SRSN)**
 * **[PULSE: Unitary-Lindbladian Sequence Engine](https://github.com/DuoNeural/PULSE)**
 * **[Official DuoNeural Website](https://duoneural.com)**
