@@ -2456,7 +2456,7 @@ python3 eval_standard_benchmarks.py \
 
 ## 🔗 DuoNeural Ecosystem
 
-* **[DuoNeural Lab on Hugging Face](https://huggingface.co/DuoNeural)** (123+ Topologies & Datasets)
+* **[DuoNeural Lab on Hugging Face](https://huggingface.co/DuoNeural)** (122+ Topologies & Datasets — #118-#122 added Nov 29 2026)
 * **[SRSN: Symplectic Reversible State Networks](https://github.com/DuoNeural/SRSN)**
 * **[PULSE: Unitary-Lindbladian Sequence Engine](https://github.com/DuoNeural/PULSE)**
 * **[Official DuoNeural Website](https://duoneural.com)**
