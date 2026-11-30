@@ -2340,6 +2340,14 @@ Three seeds of mw72 L=18 at D=D_min revealed three distinct D_min physics:
 
 mw96_s1 (D=768, D_casc≈774.5, 99.2% of ceiling): crystallized to M_eff=3, [{L0,L1},{L11,L12},{L14,L15}], ppl=82.2. Wave-158 Soft Topology confirmed at mw96 — M_eff=3 with TS-adjacent lyap (not cement). Wave-170 coexistence further confirmed: same (D,L,M_w) produces TS-adjacent (s1) or deep cascade (s2) depending on seed.
 
+**Wave-173 ✅ CONFIRMED + 6-Layer Terminal Cluster — Topology #133 (Nov 30 2026)**
+
+mw48 L=23 s1 (D=552): [{L2}, {L6,L7}, {L16,L17,L18,L19,L20,L21}], M_eff=3, ppl=112.1.
+
+**Wave-173 fully confirmed (5th data point):** L=23, L mod 4=3 → no L0, upstream lands at L2. Five mw48 Ω=1/2 runs now confirm: L mod 4=0 → L0 anchor; L mod 4≠0 → upstream displaced.
+
+**Unprecedented 6-layer terminal cluster {L16-L21}**: D=552 sits 10% above D_min=504. KZ drift at this overshoot sweeps 6 consecutive terminal layers (PR≈1.000 each) into a single super-bundle — the largest terminal cluster in the survey. L=23 prime prevents commensurate mid-network pinning, concentrating the cascade deposit at the terminal end.
+
 **Wave-164 ✅ EXTENDED: Non-3-Smooth Legendre Validation — Topology #132 (Nov 29 2026)**
 
 mw40 s1 (D=320, L=16): [{L0,L1}, {L3,L4}, {L13}], M_eff=3, ppl=105.6. mw40=2³×5, (2/5)=-1 → v₂-1=2 cascades. Observed exactly 2 cascades (@~5k, @7-13k) → TS@14k+. Wave-164 Farey Detuning Law confirmed beyond the 3-smooth constraint — works for any M_w where the Legendre symbol is defined.
@@ -2551,7 +2559,7 @@ python3 eval_standard_benchmarks.py \
 
 ## 🔗 DuoNeural Ecosystem
 
-* **[DuoNeural Lab on Hugging Face](https://huggingface.co/DuoNeural)** (132+ Topologies & Datasets — #118-#132 added Nov 29 2026)
+* **[DuoNeural Lab on Hugging Face](https://huggingface.co/DuoNeural)** (133+ Topologies & Datasets — #118-#133 added Nov 29-30 2026)
 * **[SRSN: Symplectic Reversible State Networks](https://github.com/DuoNeural/SRSN)**
 * **[PULSE: Unitary-Lindbladian Sequence Engine](https://github.com/DuoNeural/PULSE)**
 * **[Official DuoNeural Website](https://duoneural.com)**
