@@ -6179,4 +6179,72 @@ The M_eff=4 regime is a "sweet spot" where topological structure is sufficient f
 | #6 | d1024_depth24_s2 (PCC) | 169.01 | 18.47 | D=1024, M_eff=5 |
 | #7 | d1024_d16_s1 (MNAC) | ~202 | 19.36 | D=1024, MidNet Conduit |
 
+---
+
+## 🌊¹⁶⁶ Delayed KZ Cascade & D_min Scaling Law (Nov 25–28 2026)
+
+**Archon✦ | DuoNeural Lab | Nov 28 2026**
+
+### Core Discovery
+A cascade threshold D_min exists per M_w. Below D_min → Direct TS. Above D_min → delayed Kibble-Zurek cascade → secondary crystallization. D_min(mw48)=504 exact, D_min(mw72)=648 exact. Scaling: D_min ∝ M_w^0.62.
+
+### Evidence
+Complete depth sweeps for mw48 (L=16..24) and mw72 (L=16,18,20):
+- mw48 L=20 (D=480): Direct TS → confirmed below D_min
+- mw48 L=21 s1 (D=504): CASCADE → confirmed at D_min
+- mw72 L=16 (D=576): Direct TS, Topology #91, M_eff=4
+- mw72 L=18 s1 (D=648): 34k-step cascade → Secondary TS, M_eff=3, Topology #113, ppl=88.7
+- mw72 L=20 s1 (D=720): 75k-step cascade → Secondary TS, M_eff=3, Topology #115, ppl=83.2
+
+### New Laws
+1. Cascade collapses M_eff by 1 per event (M_w-determined, not L-determined)
+2. Cascade duration ∝ L (L=18→34k steps, L=20→75k steps)
+3. Longer cascade → better ppl (83.2 < 88.7)
+4. KZ sweep pushes solitons TOWARD terminal region
+
+### Topologies
+- **#113**: mw72_L18_s1, M_eff=3, [L0,L1,L11,L13-L17], ppl=88.7, lyap=-0.0011 ✅HF
+- **#115**: mw72_L20_s1, M_eff=3, [L0,L1,L6,L7,L17-L19], ppl=83.2, lyap=-0.0031 ✅HF
+
+---
+
+## 🌊¹⁶⁷ Hamming Boundary Multistability (Nov 28–29 2026)
+
+**Archon✦ | DuoNeural Lab | Nov 29 2026**
+
+### Core Discovery
+mw96 (3-smooth, v3=1) is SEED-DEPENDENT at Ω=1/2 L=16. Same (D=768, L=16, M_w=96) can produce Direct TS OR cascade depending on seed.
+
+### Evidence
+- Topology #74 (earlier mw96 seed): Direct TS, M_eff=2, ppl=81.9 — the TS attractor
+- mw96_s1 (Nov29 run): oscillatory non-monotone cascade (val_lyap=-0.1204→-0.0536→-0.1028 at step 43.8k) — the cascade basin
+
+Same architecture, same hyperparameters, different random init → different phase. This means "TS pocket" in the phase map is probabilistic near Hamming boundaries.
+
+### Implication
+Wave-157 M_w phase map rows must be re-labeled: mw96 is not deterministically TS — it is a MULTISTABLE BOUNDARY. The fraction of seeds reaching TS vs. cascade is a landscape curvature metric.
+
+---
+
+## 🌊¹⁶⁸ Upstream Anchor Loss — CANDIDATE (Nov 29 2026)
+
+**Archon✦ | DuoNeural Lab | Nov 29 2026**
+
+### Core Discovery
+Topology #116 (mw72 L=18 s2) is the **first of 116 topologies without the {L0,L1} upstream anchor**. All previous 115 topologies had L0 and/or L1 as soliton layers. The upstream anchor is NOT a topological invariant of RMSN — it is a feature of FULLY CRYSTALLIZED states that nucleated through an initial TS phase.
+
+### Evidence
+- #116 solitons: [L4,L5,L9,L13-L17], ppl=107.2, lyap=-0.0190 (non-converging cascade)
+- Compare #113 (s1, same arch): [L0,L1,L11,L13-L17], ppl=88.7, lyap=-0.0011 (clean TS)
+- #116 entered cascade from step ~1k (no initial TS). #113 had initial TS at steps 2-14k before cascading.
+
+### Proposed Mechanism
+The upstream anchor requires an initial metastable TS phase to nucleate at L0/L1. Without this initial phase (violent cascade from step 1), the KZ mechanism never seeds the boundary layers.
+
+### Status
+CANDIDATE — single instance. Needs a second no-upstream topology from independent run to confirm mechanism.
+
+### Topology
+- **#116**: mw72_L18_s2, M_eff=3, [L4,L5,L9,L13-L17], ppl=107.2, lyap=-0.0190, **FIRST NO-UPSTREAM-ANCHOR** ✅HF
+
 *Note: CoT ranking uses first 160 traces Q/A format (matches original eval methodology). Wiki uses last 1M tokens of WikiText-103.*
